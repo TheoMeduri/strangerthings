@@ -23,7 +23,6 @@ body {
 button {
   font-family: "Poppins", sans-serif;
   cursor: pointer;
-  z-index: 9;
 }
 
 header {
@@ -61,6 +60,7 @@ button {
 #preloader {
   width: 100%;
   height: 100vh;
+  inset: 0;
   z-index: 999;
   background-color: #000000;
   position: fixed;
@@ -411,11 +411,15 @@ footer {
   }
 
   #preloader {
-     svg {
-    width: 70vw; 
-     }
+    height: 110vh;
+    svg{ 
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -80%);
+      width: 70vw;
+    }
   }
-    
   h2 {
     font-size: 6vw;
   }
@@ -584,6 +588,3 @@ footer {
     }
   }
 }
-
-
-
