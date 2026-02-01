@@ -409,6 +409,12 @@ footer {
   section {
     padding: 4vw;
   }
+
+  #preloader {
+     svg {
+    width: 70vw; 
+     }
+    
   h2 {
     font-size: 6vw;
   }
@@ -577,4 +583,5 @@ footer {
     }
   }
 }
+
 
